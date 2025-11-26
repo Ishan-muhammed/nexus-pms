@@ -1,0 +1,5 @@
+{
+  "name": "NexusPMS",
+  "description": "A high-fidelity serverless Hotel Property Management System using React, Tailwind, and Firebase Firestore.",
+  "requestFramePermissions": []
+}
